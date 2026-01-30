@@ -6,7 +6,7 @@
     >
       <div class="flex space-x-2">
         <RouterLink
-          class="block rounded-md px-3 py-2 text-base font-normal rounded-md transition-all"
+          class="block rounded-md px-3 py-2 text-base font-normal transition-all"
           :class="
             route.path === '/home'
               ? 'bg-white shadow'
@@ -18,7 +18,7 @@
         </RouterLink>
 
         <RouterLink
-          class="block rounded-md px-3 py-2 text-base font-normal rounded-md transition-all"
+          class="block rounded-md px-3 py-2 text-base font-normal transition-all"
           :class="
             route.path === '/documents/create'
               ? 'bg-white shadow'
@@ -31,8 +31,8 @@
       </div>
 
       <button
-        class="block rounded-md px-3 py-2 text-base font-normal rounded-md transition-all ml-auto border border-gray-300 hover:border-gray-400"
-        @click="logoutMutation.mutate"
+        class="block rounded-md px-3 py-2 text-base font-normal transition-all ml-auto border border-gray-300 hover:border-gray-400"
+        @click="logoutMutation.mutate()"
       >
         Logout
       </button>
