@@ -44,7 +44,7 @@
 <script setup lang="ts">
 import { useMutation } from "@tanstack/vue-query";
 import { useRoute, useRouter } from "vue-router";
-import { authClient } from "./client";
+import { authClient } from "./api";
 import { useLocalStorage } from "@vueuse/core";
 
 const route = useRoute();
