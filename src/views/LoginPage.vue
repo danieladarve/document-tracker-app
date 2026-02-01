@@ -98,7 +98,8 @@
 <script lang="ts" setup>
 import { useMutation } from "@tanstack/vue-query";
 import { reactive } from "vue";
-import { LoginPayload, authClient } from "../client";
+import { authClient } from "../api";
+import type { LoginPayload } from "../types";
 import { useLocalStorage } from "@vueuse/core";
 import { useRouter } from "vue-router";
 
